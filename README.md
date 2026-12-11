@@ -12,6 +12,10 @@ npm create astro@latest -- --template basics
 
 ![basics](https://user-images.githubusercontent.com/4677417/186188965-73453154-fdec-4d6b-9c34-cb35c248ae5b.png)
 
+## Edit the editorial homepage
+
+[`src/pages/index.astro`](src/pages/index.astro) assembles the featured-post landing page. For the opening view, start with the `Hero` and `Posts` imports. The route also places `Categories`, `Authors` and `Testimonials` into the page; inspect `JoinUsPosts` for the closing block. Use `npm run dev` to inspect the change and `npm run build` to check the static output.
+
 ## 🚀 Project Structure
 
 Inside of your Astro project, you'll see the following folders and files:
