@@ -1,5 +1,11 @@
 # Astro Starter Kit: Basics
 
+## Where a featured post lives
+
+Edit [posts.astro](src/components/home/posts.astro) to change the featured image and article copy on the homepage. This block imports a local image and renders sample article entries directly in the template; it is not a CMS feed.
+
+The **View All** control links to the existing [feautured-posts.astro](src/pages/feautured-posts.astro) route. The current spelling is part of the public path, so update the link and route together if you rename it. [post.astro](src/pages/post.astro) is the separate article-page template.
+
 ```
 npm create astro@latest -- --template basics
 ```
