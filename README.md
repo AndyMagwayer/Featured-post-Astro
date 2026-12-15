@@ -1,3 +1,9 @@
+## Regression check for the section stack
+
+The homepage imports separate Hero, Posts, About and Categories components. When changing where a featured item appears, verify that the regular Posts section still appears and the surrounding sections retain their intended order in the production preview.
+
+**Source to inspect:** [`src/pages/index.astro`](src/pages/index.astro), [`package.json`](package.json).
+
 # Astro Starter Kit: Basics
 
 ```
