@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Contact page is a prototype
+
+The [contact controls](src/components/contact-us/outputs.astro) use `input type="button"` placeholders for name, email, topic and message, plus a separate Send button. They are not editable form fields and that component does not submit a request. Treat the view as a layout reference, not a working contact channel.
