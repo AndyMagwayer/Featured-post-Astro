@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## About-page figures are illustrative
+
+The [About Us hero](src/components/about-us/about-us-hero.astro) renders its three statistic counts directly in the component markup. They are sample presentation values, not analytics. Replace them with sourced figures or label them as mock data before reusing the design.
