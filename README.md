@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Check the About hero overlap
+
+The [About hero component](src/components/about-us/about-us-hero.astro) shifts its text wrapper down by 64 px and places it on a higher stacking layer. When replacing the headline or paragraph with real copy, test the longer text against the next banner rather than adjusting typography in isolation.
