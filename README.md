@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Related posts are a static link prototype
+
+[The related-post block](src/components/posts/next-posts.astro) displays three local-image cards, each linking to the same `/post` URL. It demonstrates a recommendation layout, not navigation to three distinct article records. When adding real articles, test each card destination individually rather than considering navigation verified just because the first card opens.
