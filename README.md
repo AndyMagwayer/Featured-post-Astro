@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Audit the fifth listing card's link separately
+
+The first four entries in [post-card.astro](src/components/post-card.astro) put an anchor around their heading, but the fifth entry has a plain heading and an empty link nested inside another anchor-shaped text element. Check the fifth card with keyboard navigation and inspect its accessible link name. When converting the fixtures into an article collection, render one named anchor for each article and keep the description as ordinary text.
